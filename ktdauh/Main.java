@@ -52,7 +52,7 @@ public class Main {
         students = new Student[n];
 
         for (int i = 0; i < n; i++) {
-            System.out.println("👉 Nhập sinh viên thứ " + (i + 1));
+            System.out.println(" Nhập sinh viên thứ " + (i + 1));
             Student st = new Student();
 
             while (true) {
